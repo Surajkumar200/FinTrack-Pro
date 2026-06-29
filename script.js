@@ -205,7 +205,7 @@ document.addEventListener('DOMContentLoaded', () => {
             // Elegant Toastify feedback instead of another annoying alert
             Toastify({
                 text: "💥 All data cleared successfully!",
-                duration: 3000,
+                duration: 1000,
                 gravity: "top",
                 position: "right",
                 style: {
